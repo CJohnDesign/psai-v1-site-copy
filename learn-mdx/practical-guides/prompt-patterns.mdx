@@ -1,0 +1,200 @@
+---
+title: Prompt Patterns
+description: Learn effective patterns and templates for creating powerful prompts that get the best results from AI models.
+difficulty: intermediate
+lastUpdated: 2025-04-26
+readingTime: 8 min read
+---
+
+# Prompt Patterns
+
+## Introduction
+
+Prompt patterns are reusable structures and techniques that help you consistently get better results from language models. Like design patterns in software engineering, these patterns represent proven solutions to common prompting challenges.
+
+## Why Use Prompt Patterns?
+
+Well-designed prompt patterns offer several benefits:
+
+- **Consistency**: Standardized approaches yield more predictable results
+- **Efficiency**: Avoid reinventing the wheel with each new prompt
+- **Performance**: Improve the quality of AI-generated outputs
+- **Clarity**: Communicate your intent more effectively to the model
+
+## Core Prompt Patterns
+
+### 1. The Role Assigner Pattern
+
+Assign a specific role or identity to the AI to frame its responses.
+
+```
+You are an experienced {PROFESSION} with expertise in {DOMAIN}.
+Your task is to {TASK} for a {TARGET AUDIENCE}.
+```
+
+**Example:**
+```
+You are an experienced data scientist with expertise in machine learning.
+Your task is to explain gradient descent algorithms for a non-technical audience.
+```
+
+### 2. The Template Pattern
+
+Provide a clear structure for the AI to follow in its response.
+
+```
+Please provide your answer in the following format:
+
+1. Summary: A brief overview
+2. Key Points: Bullet points of important information
+3. Detailed Explanation: In-depth analysis
+4. Examples: Practical applications
+5. References: Sources or further reading
+```
+
+### 3. The Example-Led Pattern
+
+Demonstrate the expected output with examples before asking for a similar result.
+
+```
+Here are two examples of {TASK TYPE}:
+
+Example 1: 
+{DETAILED EXAMPLE 1}
+
+Example 2:
+{DETAILED EXAMPLE 2}
+
+Now, please create a similar {TASK TYPE} about {NEW TOPIC}.
+```
+
+### 4. The Constraint Pattern
+
+Specify limitations or boundaries for the AI's response.
+
+```
+Explain {CONCEPT} in exactly 3 paragraphs.
+Use only terminology that a 14-year-old would understand.
+Do not use technical jargon or references to {EXCLUDED TOPIC}.
+```
+
+### 5. The Step-by-Step Pattern
+
+Request a methodical, sequential response.
+
+```
+Break down the process of {TASK} into steps.
+For each step, explain:
+1. What actions to take
+2. Why this step is necessary
+3. Common pitfalls to avoid
+```
+
+## Advanced Prompt Patterns
+
+### 1. The Persona Simulation Pattern
+
+Create a dialogue between multiple viewpoints to explore a topic from different angles.
+
+```
+Simulate a conversation between three experts discussing {TOPIC}:
+- A critic who highlights potential problems
+- A supporter who emphasizes advantages
+- A neutral moderator who balances both perspectives
+
+Each should provide their unique insight on {SPECIFIC ASPECT}.
+```
+
+### 2. The Reverse-Engineering Pattern
+
+Ask the AI to work backward from a desired outcome.
+
+```
+I want to achieve {SPECIFIC OUTCOME}.
+Assuming this goal has been successfully reached, walk backward through the most 
+likely steps that led to this success.
+```
+
+### 3. The Comparative Analysis Pattern
+
+Request a structured comparison between multiple items or concepts.
+
+```
+Compare and contrast {CONCEPT A} and {CONCEPT B} using the following criteria:
+- Core principles
+- Historical development
+- Practical applications
+- Limitations and criticisms
+- Future potential
+```
+
+### 4. The Feedback Loop Pattern
+
+Use iterative refinement to improve outputs.
+
+```
+Initial request: Create {OUTPUT TYPE} about {TOPIC}.
+
+Follow-up: Review your previous response and identify three ways it could be improved.
+Now provide a revised version incorporating these improvements.
+```
+
+### 5. The Context-Setting Pattern
+
+Provide rich background information to frame the AI's understanding.
+
+```
+BACKGROUND:
+{DETAILED CONTEXT ABOUT THE SITUATION, PROBLEM, OR TOPIC}
+
+CURRENT STATUS:
+{DESCRIPTION OF THE PRESENT STATE}
+
+GOAL:
+{CLEAR STATEMENT OF THE DESIRED OUTCOME}
+
+QUESTION:
+Based on this context, {SPECIFIC QUESTION OR REQUEST}
+```
+
+## Combining Patterns
+
+Multiple patterns can be combined for more sophisticated interactions:
+
+```
+You are a senior financial advisor with 20 years of experience in estate planning.
+[Role Assigner Pattern]
+
+BACKGROUND:
+A client (65 years old) wants to optimize their retirement withdrawal strategy.
+They have $1.2M in a 401(k), $500K in a Roth IRA, and $300K in taxable accounts.
+[Context-Setting Pattern]
+
+Please analyze this situation and provide recommendations in the following format:
+1. Summary of key considerations
+2. Recommended withdrawal sequence
+3. Tax optimization strategies
+4. Potential risks and contingency plans
+5. Timeline with specific actions
+[Template Pattern]
+
+For each recommendation, explain:
+- The rationale behind it
+- The potential financial impact
+- Alternative approaches that were considered
+[Step-by-Step Pattern]
+```
+
+## Common Pitfalls and Solutions
+
+| Pitfall | Solution |
+|---------|----------|
+| Vague instructions | Be specific about desired format, length, and content |
+| Contradictory requirements | Review prompts for logical consistency |
+| Information overload | Focus on essential context only |
+| Unclear priorities | Specify which aspects are most important |
+| Lack of examples | Provide examples of desired outputs |
+
+## Conclusion
+
+Effective prompt patterns are the key to unlocking the full potential of AI language models. By understanding and applying these patterns, you can create more consistent, higher-quality interactions. Experiment with different patterns to find what works best for your specific use cases, and don't hesitate to combine patterns for more sophisticated results. 

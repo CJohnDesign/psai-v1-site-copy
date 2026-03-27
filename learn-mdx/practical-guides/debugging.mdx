@@ -1,0 +1,70 @@
+---
+title: Debugging
+description: Squashing bugs and fixing AI hiccups—one step at a time!
+difficulty: beginner
+lastUpdated: 2025-04-26
+readingTime: 5 min read
+---
+
+# Debugging
+
+When your AI starts acting up, don't panic—debugging is your trusty toolkit for finding and fixing what's gone sideways. Whether it's a model that's suddenly shy or a pipeline that's throwing tantrums, you can get things back on track!
+
+---
+
+## Why Debugging Matters
+
+Even the best AI models have their "oops" moments. Debugging helps you:
+- **Spot mistakes:** Find out where things went wrong (and why)
+- **Fix issues fast:** Get your AI back to its brilliant self
+- **Learn as you go:** Every bug is a lesson in disguise
+
+> "A bug is just an AI's way of asking for attention."
+
+---
+
+## The Debugging Process
+
+1. **Reproduce the Problem:** Can you make the bug happen again? Consistency is key!
+2. **Check the Logs:** Your logs are like a diary for your AI—read them for clues.
+3. **Isolate the Issue:** Narrow it down. Is it the data, the model, or the code?
+4. **Test Hypotheses:** Change one thing at a time and see what happens.
+5. **Fix and Verify:** Patch it up, then test to make sure it's really fixed.
+
+---
+
+## Common Pitfalls (and How to Dodge Them)
+
+- **Silent Failures:** No error, but no output? Check for swallowed exceptions or missing data.
+- **Data Dramas:** Sometimes the bug isn't in your code—it's in your data! Look for typos, missing values, or weird formats.
+- **Version Confusion:** Did you update a library? Models and dependencies can be finicky about versions.
+- **Overfitting Follies:** Your model works great on training data but flops on new data. Always test on fresh samples!
+
+---
+
+## Practical Debugging Tips
+
+- **Print Everything:** Sometimes a good old `console.log` or `print()` is your best friend.
+- **Use Assertions:** Catch problems early with assert statements.
+- **Visualize:** Plot your data and predictions—patterns (and problems) pop out!
+- **Rubber Duck Debugging:** Explain your problem out loud (to a friend, a rubber duck, or your favorite AI assistant).
+- **Ask for Help:** Sometimes a fresh pair of eyes (or a new perspective) is all you need.
+
+---
+
+## Example: Debugging a Model That Predicts Only One Class
+
+Let's say your classifier always predicts "cat," no matter what you feed it. What gives?
+
+1. **Check the Data:** Are all your labels actually "cat"? Oops!
+2. **Inspect the Model:** Did you accidentally freeze all but one output?
+3. **Review the Training Loop:** Are you shuffling your data? Is your loss function correct?
+4. **Try a Simpler Example:** Can your model learn a tiny, toy dataset?
+
+> "If at first you don't succeed, try a smaller batch size."
+
+---
+
+## The Takeaway
+
+Debugging isn't just about fixing what's broken—it's about understanding your AI, learning from mistakes, and building something even better. Every bug you squash is a step toward mastery. 

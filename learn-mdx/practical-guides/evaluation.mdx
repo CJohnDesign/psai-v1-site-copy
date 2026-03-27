@@ -1,0 +1,86 @@
+---
+title: Evaluation
+description: Grading your AI's homework—how do you know it's working?
+difficulty: beginner
+lastUpdated: 2024-06-27
+readingTime: 4 min read
+---
+
+# Evaluation
+
+How do you know if your AI is making the grade? Evaluation is the art (and science!) of measuring how well your AI models are performing—so you can improve, iterate, and trust their results.
+
+---
+
+## Why Evaluate?
+
+Imagine teaching a robot to bake cookies. You wouldn’t just hope for the best—you’d taste the cookies, check if they’re burnt, and maybe even ask your friends for feedback. AI is no different! Evaluation helps you:
+
+- **Measure accuracy:** Is your model getting the right answers?
+- **Spot weaknesses:** Where does it stumble or make silly mistakes?
+- **Track progress:** Are your tweaks making things better or worse?
+- **Build trust:** Show users (and yourself) that your AI is reliable.
+
+---
+
+## Types of Evaluation
+
+### 1. **Quantitative Metrics**
+
+Numbers don’t lie! Here are some common ways to score your AI:
+
+- **Accuracy:** What percent of answers are correct?
+- **Precision & Recall:** How good is your model at finding the right stuff (and not missing anything important)?
+- **F1 Score:** The perfect balance between precision and recall.
+- **Loss:** How far off are your predictions, on average?
+
+> **Pro tip:** Pick metrics that match your real-world goals. For a spam filter, catching all spam (recall) might matter more than never flagging a real email (precision).
+
+---
+
+### 2. **Qualitative Evaluation**
+
+Sometimes, numbers aren’t enough. You’ll want to:
+
+- **Read sample outputs:** Do they make sense? Are they helpful?
+- **Ask users for feedback:** What do real people think?
+- **Red team it:** Try to break your model with tricky or adversarial examples.
+
+---
+
+## The Evaluation Process
+
+1. **Define Success:** What does “good” look like for your use case?
+2. **Collect a Test Set:** Use data your model hasn’t seen before.
+3. **Run the Model:** Get predictions on your test set.
+4. **Score the Results:** Use your chosen metrics.
+5. **Analyze & Iterate:** Where did it shine? Where did it flop? What’s next?
+
+---
+
+## Common Pitfalls (and How to Dodge Them)
+
+- **Overfitting:** Your model is a star student on the training set, but flunks the test. Always evaluate on fresh data!
+- **Cherry-picking:** Don’t just show off the best results—look at the full picture.
+- **Ignoring edge cases:** Real users are creative. Test weird, rare, or tricky scenarios.
+
+---
+
+## Example: Evaluating a Sentiment Classifier
+
+Let’s say you built an AI to detect happy vs. sad movie reviews.
+
+```js
+// Pseudo-code for evaluation
+const predictions = model.predict(testReviews)
+const accuracy = calculateAccuracy(predictions, testLabels)
+console.log(`Model accuracy: ${accuracy * 100}%`)
+```
+
+But don’t stop at the numbers! Read a few reviews where your model got it wrong. Was the language tricky? Did sarcasm trip it up? That’s where the magic (and learning) happens.
+
+---
+
+## The Takeaway
+
+Evaluation isn’t just a checkbox—it’s your AI’s report card, compass, and safety net. The more thoughtfully you evaluate, the more confident you’ll be in your AI’s real-world performance.
